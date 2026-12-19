@@ -1,0 +1,19 @@
+{
+  "name": "FlightDesk Aviation TV",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:22",
+  "forwardPorts": [4876],
+  "portsAttributes": {
+    "4876": {
+      "label": "FlightDesk TV Local Server",
+      "onAutoForward": "openBrowser"
+    }
+  },
+  "postAttachCommand": "npm run dev",
+  "customizations": {
+    "vscode": {
+      "settings": {
+        "terminal.integrated.defaultProfile.linux": "bash"
+      }
+    }
+  }
+}
