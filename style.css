@@ -767,8 +767,8 @@ h4 { font: 700 11px 'JetBrains Mono', monospace; text-transform: uppercase; lett
   letter-spacing: 0.7px;
 }
 .chyron-track-wrap { flex: 1; overflow: hidden; white-space: nowrap; }
-.chyron-track { display: inline-flex; animation: chyronScroll 55s linear infinite; }
-.chyron-track-wrap:hover .chyron-track { animation-play-state: paused; }
+.chyron-track { display: inline-flex; animation: chyronScroll 230s linear infinite; }
+.chyron-track-wrap:hover .chyron-track, .chyron-track-wrap:active .chyron-track { animation-play-state: paused; }
 .chyron-item { display: inline-flex; align-items: center; gap: 8px; padding: 0 22px; color: #e2e8f0; }
 .chyron-item b { color: var(--amber); }
 .chyron-item i { color: var(--muted); font-style: normal; }
